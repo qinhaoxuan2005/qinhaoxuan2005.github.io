@@ -11,105 +11,116 @@
 </head>
 <body id="top">
   <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="site-header-inner wrap">
-      <a class="wordmark" href="#top">Haoxuan Qin</a>
-      <nav aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
+  <div class="page-layout">
+    <aside class="sidebar" aria-label="Profile and navigation">
+      <header class="profile">
+        <img class="avatar" src="./assets/avatar.jpg" width="460" height="460" alt="GitHub avatar showing a plush dog wearing sunglasses and headphones">
+        <div class="profile-info">
+          <h1>Haoxuan Qin <span lang="zh-Hans">秦浩轩</span></h1>
+          <p>Computer Science Undergraduate</p>
+          <p><a href="https://www.zjut.edu.cn/">Zhejiang University of Technology</a></p>
+          <a class="github-link" href="https://github.com/Quaerd">GitHub @Quaerd <span aria-hidden="true">↗</span></a>
+        </div>
+      </header>
+      <nav class="section-nav" aria-label="Page sections">
+        <ul>
+          <li><a href="#about">About Me</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#publications-awards">Publications &amp; Awards</a></li>
+          <li><a href="#education">Education Experience</a></li>
+          <li><a href="#projects">Internships and Projects</a></li>
+        </ul>
       </nav>
-    </div>
-  </header>
+    </aside>
 
-  <main class="wrap" id="main">
-    <section class="intro" id="about" aria-labelledby="name">
-      <div class="intro-copy">
-        <p class="affiliation"><span></span><a href="https://www.zjut.edu.cn/">Zhejiang University of Technology</a></p>
-        <h1 id="name">Haoxuan Qin <span lang="zh-Hans">秦浩轩</span></h1>
-        <p class="intro-lead">Computer Science Undergraduate</p>
-        <p class="intro-body">I’m a computer science undergraduate interested in how AI systems reason over visual information. My research focuses on long-video understanding, multimodal large language models, and reasoning grounded in visual evidence. I’ve also worked on computer vision for robotics and industrial measurement.</p>
-        <div class="profile-links">
-          <a class="button primary" href="#research">Explore my research <span aria-hidden="true">↓</span></a>
-          <a class="button" href="https://github.com/Quaerd">GitHub <span aria-hidden="true">↗</span></a>
+    <main id="main">
+      <section class="section about" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About Me</h2>
+        <p>I’m a computer science undergraduate at <a href="https://www.zjut.edu.cn/">Zhejiang University of Technology</a>. My research focuses on <strong>long-video understanding</strong>, <strong>multimodal large language models</strong>, and how these models can use visual evidence to answer questions about videos.</p>
+        <p>I co-authored <a href="#videohv">VideoHV-Agent</a>, a framework that verifies candidate answers against relevant clips from long videos. I’ve also led student projects in robot vision, multi-robot coordination, and industrial measurement.</p>
+      </section>
+
+      <section class="section" id="news" aria-labelledby="news-title">
+        <h2 id="news-title">News</h2>
+        <ul class="dated-list">
+          <li><time datetime="2026-04">Apr 2026</time><span>We released the <a href="https://github.com/Haorane/VideoHV-Agent">VideoHV-Agent code</a>.</span></li>
+          <li><time datetime="2026-02">Feb 2026</time><span>Our paper <a href="#videohv">Think, Then Verify</a> was accepted to CVPR 2026.</span></li>
+        </ul>
+      </section>
+
+      <section class="section" id="publications-awards" aria-labelledby="publications-awards-title">
+        <h2 id="publications-awards-title">Publications &amp; Awards</h2>
+        <div class="subsection" id="research">
+          <h3>Publications</h3>
+          <article class="paper" id="videohv">
+            <div class="paper-copy">
+              <p class="paper-venue">CVPR 2026</p>
+              <h4><a href="https://arxiv.org/abs/2603.04977">Think, Then Verify: A Hypothesis-Verification Multi-Agent Framework for Long Video Understanding</a></h4>
+              <p class="authors">Zheng Wang, Haoran Chen, <strong>Haoxuan Qin</strong>, Zhipeng Wei, Tianwen Qian, Cong Bai</p>
+              <p>VideoHV-Agent turns candidate answers into testable hypotheses and checks them against relevant video moments before selecting an answer.</p>
+              <ul class="paper-links" aria-label="Publication links">
+                <li><a href="https://arxiv.org/abs/2603.04977">arXiv <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://arxiv.org/pdf/2603.04977">PDF <span aria-hidden="true">↗</span></a></li>
+                <li><a href="https://github.com/Haorane/VideoHV-Agent">Code <span aria-hidden="true">↗</span></a></li>
+              </ul>
+            </div>
+            <figure class="workflow">
+              <figcaption>VideoHV-Agent workflow</figcaption>
+              <ol>
+                <li>Form a hypothesis</li>
+                <li>Identify the clue to check</li>
+                <li>Verify against video evidence</li>
+                <li>Choose an answer</li>
+              </ol>
+            </figure>
+          </article>
         </div>
-      </div>
-      <figure class="portrait">
-        <img src="./assets/avatar.jpg" width="460" height="460" alt="A plush dog wearing sunglasses and headphones">
-        <figcaption><span>GitHub avatar</span><a href="https://github.com/Quaerd">@Quaerd <span aria-hidden="true">↗</span></a></figcaption>
-      </figure>
-    </section>
+        <div class="subsection" id="awards">
+          <h3>Selected Awards</h3>
+          <ul class="dated-list">
+            <li><time datetime="2025-10">Oct 2025</time><span>Zhejiang Provincial Government Scholarship</span></li>
+            <li><time datetime="2025-10">Oct 2025</time><span><strong>First Prize</strong>, RoboCup China / FIRA 5v5 Simulation National Finals</span></li>
+            <li><time datetime="2025-08">Aug 2025</time><span><strong>Third Prize</strong>, RoboCup China Advanced Vision Challenge in Industrial Measurement</span></li>
+          </ul>
+        </div>
+      </section>
 
-    <section class="section" id="news" aria-labelledby="news-title">
-      <h2 id="news-title">News</h2>
-      <ul class="timeline">
-        <li><time datetime="2026-04">Apr 2026</time><span>We released the <a href="https://github.com/Haorane/VideoHV-Agent">VideoHV-Agent code</a>.</span></li>
-        <li><time datetime="2026-02">Feb 2026</time><span>Our paper <a href="#videohv">Think, Then Verify</a> was accepted to CVPR 2026.</span></li>
-      </ul>
-    </section>
-
-    <section class="section" id="research" aria-labelledby="research-title">
-      <h2 id="research-title">Selected Research</h2>
-      <article class="paper" id="videohv">
-        <div class="paper-copy">
-          <p class="paper-venue">CVPR 2026</p>
-          <h3><a href="https://arxiv.org/abs/2603.04977">Think, Then Verify<span class="paper-subtitle"> A Hypothesis–Verification Multi-Agent Framework for Long Video Understanding</span></a></h3>
-          <p class="authors">Zheng Wang, Haoran Chen, <strong>Haoxuan Qin</strong>, Zhipeng Wei, Tianwen Qian, Cong Bai</p>
-          <p>VideoHV-Agent turns candidate answers into testable hypotheses and checks them against relevant video moments before selecting an answer.</p>
-          <div class="paper-links">
-            <a href="https://arxiv.org/abs/2603.04977">Paper <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/Haorane/VideoHV-Agent">Code <span aria-hidden="true">↗</span></a>
+      <section class="section" id="education" aria-labelledby="education-title">
+        <h2 id="education-title">Education Experience</h2>
+        <div class="education-row">
+          <div>
+            <h3><a href="https://www.zjut.edu.cn/">Zhejiang University of Technology</a></h3>
+            <p>B.Eng. in Computer Science and Technology</p>
           </div>
+          <p class="education-date"><time datetime="2023-09">Sep 2023</time> – <time datetime="2027-06">Jun 2027</time> (expected)</p>
         </div>
-        <figure class="workflow">
-          <figcaption>VideoHV-Agent workflow</figcaption>
-          <ol>
-            <li>Form a hypothesis</li>
-            <li>Identify the clue to check</li>
-            <li>Verify against video evidence</li>
-            <li>Choose an answer</li>
-          </ol>
-        </figure>
-      </article>
-    </section>
+      </section>
 
-    <section class="section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Selected Projects</h2>
-      <div class="projects">
-        <article>
-          <p class="project-area">Robot Vision</p>
-          <h3>RoboMaster University League</h3>
-          <p>I led the vision group and developed modules for object detection, pose estimation, and camera calibration.</p>
-        </article>
-        <article>
-          <p class="project-area">Multi-Robot Systems</p>
-          <h3>RoboCup China / FIRA Simulation</h3>
-          <p>I led our team’s work on motion control, path planning, and coordination in a simulated five-a-side robot soccer competition.</p>
-        </article>
-        <article>
-          <p class="project-area">3D Computer Vision</p>
-          <h3>Industrial Vision Measurement</h3>
-          <p>I led the development of a depth-camera pipeline that segments point clouds, identifies objects, and measures their dimensions.</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="section education" id="education" aria-labelledby="education-title">
-      <h2 id="education-title">Education</h2>
-      <div class="education-row">
-        <div>
-          <h3><a href="https://www.zjut.edu.cn/">Zhejiang University of Technology</a></h3>
-          <p>B.Eng. in Computer Science and Technology</p>
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <h2 id="projects-title">Internships and Projects</h2>
+        <div class="project-list">
+          <article>
+            <h3>RoboMaster University League</h3>
+            <p class="project-role">Vision Group Lead</p>
+            <p>I led the vision group and developed modules for object detection, pose estimation, and camera calibration.</p>
+          </article>
+          <article>
+            <h3>RoboCup China / FIRA 5v5 Simulation</h3>
+            <p class="project-role">Team Lead</p>
+            <p>I led our team’s work on motion control, path planning, and coordination in a simulated five-a-side robot soccer competition.</p>
+          </article>
+          <article>
+            <h3>RoboCup China Advanced Vision Challenge</h3>
+            <p class="project-role">Team Lead · Industrial Measurement</p>
+            <p>I led the development of a depth-camera pipeline that segments point clouds, identifies objects, and measures their dimensions.</p>
+          </article>
         </div>
-        <p class="education-date"><time datetime="2023-09">Sep 2023</time> – <time datetime="2027-06">Jun 2027</time> (expected)</p>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer wrap">
-    <span>Haoxuan Qin <span lang="zh-Hans">秦浩轩</span></span>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
-  </footer>
+      <footer class="site-footer">
+        <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </footer>
+    </main>
+  </div>
 </body>
 </html>
